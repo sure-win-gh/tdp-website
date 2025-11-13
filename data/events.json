@@ -1,0 +1,31 @@
+[
+  {
+    "date": "Sunday 17th November",
+    "eventName": "The Square",
+    "location": "Glynneath, SA11 5DA",
+    "time": "10am-2pm",
+    "mapLink": "https://maps.google.com/?q=Glynneath+Square"
+  },
+  {
+    "date": "Saturday 23rd November",
+    "eventName": "Neath Market",
+    "location": "Neath Town Centre",
+    "time": "9am-4pm",
+    "mapLink": ""
+  },
+  {
+    "date": "Sunday 1st December",
+    "eventName": "Christmas Market",
+    "location": "Aberdare Park",
+    "time": "10am-3pm",
+    "mapLink": ""
+  },
+  {
+    "date": "Saturday 7th December",
+    "eventName": "Festive Food Fair",
+    "location": "Swansea Marina",
+    "time": "11am-5pm",
+    "mapLink": ""
+  }
+]
+
